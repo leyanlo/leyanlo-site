@@ -1,4 +1,3 @@
-import { OutboundLink } from 'gatsby-plugin-google-analytics';
 import React from 'react';
 
 import {
@@ -23,7 +22,6 @@ const BldPage = () => (
         <p>
           For an in-depth tutorial on blindfold cubing, please see{' '}
           <StyledAnchor
-            as={OutboundLink}
             href="http://cubefreak.net/bld/3op_guide.php"
             target="_blank"
             rel="noopener noreferrer"

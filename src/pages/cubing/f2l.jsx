@@ -1,4 +1,3 @@
-import { OutboundLink } from 'gatsby-plugin-google-analytics';
 import React from 'react';
 
 import {
@@ -22,11 +21,7 @@ const F2LPage = () => (
         <AlgGrid>
           {f2lCases.map(f2lCase => (
             <AlgGridItem key={f2lCase.id}>
-              <AlgGridIdAnchor
-                as={OutboundLink}
-                href={`#${f2lCase.id}`}
-                name={f2lCase.id}
-              >
+              <AlgGridIdAnchor href={`#${f2lCase.id}`} name={f2lCase.id}>
                 {f2lCase.id}
               </AlgGridIdAnchor>
               <F2lPattern pattern={f2lCase.pattern} />

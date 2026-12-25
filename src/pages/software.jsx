@@ -1,4 +1,3 @@
-import { OutboundLink } from 'gatsby-plugin-google-analytics';
 import React from 'react';
 
 import { Article } from '../components/styled/article';
@@ -22,10 +21,7 @@ const SoftwarePage = () => (
           <ListItem>Debugging minified code</ListItem>
         </UnorderedList>
         <p>
-          <StyledAnchor
-            as={OutboundLink}
-            href="/docs/leyan-lo-resume-2018-03-21.pdf"
-          >
+          <StyledAnchor href="/docs/leyan-lo-resume-2018-03-21.pdf">
             <StyledAnchorIcon as={FileIcon} />
             Download my resume
           </StyledAnchor>

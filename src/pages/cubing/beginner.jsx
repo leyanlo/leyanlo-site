@@ -1,4 +1,3 @@
-import { OutboundLink } from 'gatsby-plugin-google-analytics';
 import React from 'react';
 
 import { Article } from '../../components/styled/article';
@@ -18,7 +17,7 @@ const BeginnerPage = () => (
           Rubik’s cube.
         </p>
         <p>
-          <StyledAnchor as={OutboundLink} href="/docs/cube-solution.pdf">
+          <StyledAnchor href="/docs/cube-solution.pdf">
             <StyledAnchorIcon as={FileIcon} />
             Download my beginner solution
           </StyledAnchor>

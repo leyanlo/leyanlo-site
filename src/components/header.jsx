@@ -1,6 +1,5 @@
 import * as PropTypes from 'prop-types';
 import { Link } from 'gatsby';
-import { OutboundLink } from 'gatsby-plugin-google-analytics';
 import React from 'react';
 import styled from 'styled-components';
 
@@ -85,7 +84,6 @@ const Header = ({ siteTitle }) => (
       <Navbar />
       <HeaderGap />
       <HeaderIconWrapper
-        as={OutboundLink}
         href="https://twitter.com/leyanlo"
         title="Twitter"
         target="_blank"

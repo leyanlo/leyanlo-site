@@ -1,4 +1,3 @@
-import { OutboundLink } from 'gatsby-plugin-google-analytics';
 import React from 'react';
 import reactStringReplace from 'react-string-replace-recursively';
 
@@ -21,11 +20,7 @@ const commentReplaceConfig = {
   oll: {
     pattern: /(OLL \d+)/g,
     matcherFn: (rawText, processed, key) => (
-      <StyledAnchor
-        as={OutboundLink}
-        href={`#${rawText.replace(/^OLL /, '')}`}
-        key={key}
-      >
+      <StyledAnchor href={`#${rawText.replace(/^OLL /, '')}`} key={key}>
         {processed}
       </StyledAnchor>
     )
@@ -40,11 +35,7 @@ const OllPage = () => (
         <AlgGrid>
           {ollCases.map(ollCase => (
             <AlgGridItem key={ollCase.id}>
-              <AlgGridIdAnchor
-                as={OutboundLink}
-                href={`#${ollCase.id}`}
-                name={ollCase.id}
-              >
+              <AlgGridIdAnchor href={`#${ollCase.id}`} name={ollCase.id}>
                 {ollCase.id}
               </AlgGridIdAnchor>
               <OllPattern pattern={ollCase.pattern} />
