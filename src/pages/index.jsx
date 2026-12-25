@@ -18,6 +18,7 @@ const IndexPage = ({ data }) => (
         <HeroImage
           fixed={data.file.childImageSharp.fixed}
           alt="Headshot"
+          loading="eager"
           style={{
             position: 'absolute'
           }}
@@ -58,7 +59,13 @@ IndexPage.propTypes = {
   data: PropTypes.shape({
     file: PropTypes.shape({
       childImageSharp: PropTypes.shape({
-        fixed: PropTypes.object.isRequired
+        fixed: PropTypes.shape({
+          base64: PropTypes.string,
+          width: PropTypes.number.isRequired,
+          height: PropTypes.number.isRequired,
+          src: PropTypes.string.isRequired,
+          srcSet: PropTypes.string.isRequired
+        }).isRequired
       }).isRequired
     }).isRequired
   }).isRequired
